@@ -1,0 +1,28 @@
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environments
+.venv/
+venv/
+
+# Ignore raw and processed datasets
+data/raw/
+data/processed/
+
+# Ignore PyTorch model files
+*.pth
+*.pt
+
+# Ignore notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore environment variables and secrets
+.env
+
+# Ignore IDE settings
+.vscode/
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
