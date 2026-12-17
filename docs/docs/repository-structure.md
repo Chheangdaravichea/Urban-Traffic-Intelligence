@@ -65,6 +65,4 @@ Large datasets, raw traffic videos, and trained model checkpoints should not be 
 
 They will be stored locally or in an appropriate external storage location. The repository will contain the necessary documentation and configuration files.
 
-## 6. Current Status
 
-This directory structure is a proposed organization for the project. The folders and implementation files will be created progressively as development begins.
